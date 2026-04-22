@@ -9,6 +9,10 @@ namespace Monogame_4_Bomb
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
 
+        bool explode;
+
+        float seconds;
+
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
