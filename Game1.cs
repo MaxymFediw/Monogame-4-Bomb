@@ -13,6 +13,14 @@ namespace Monogame_4_Bomb
 
         float seconds;
 
+        Texture2D bombTexture, plierTexture;
+
+        Rectangle Window;
+
+        Rectangle bomb;
+
+        SpriteFont timeFont;
+
         public Game1()
         {
             _graphics = new GraphicsDeviceManager(this);
@@ -24,6 +32,14 @@ namespace Monogame_4_Bomb
         {
             // TODO: Add your initialization logic here
 
+            Window = new Rectangle(0, 0, 800, 500);
+
+            _graphics.PreferredBackBufferWidth = Window.Width;
+            _graphics.PreferredBackBufferHeight = Window.Height;
+            _graphics.ApplyChanges();
+           
+            bomb = new Rectangle(50, 50, 700, 400);
+
             base.Initialize();
         }
 
@@ -32,6 +48,8 @@ namespace Monogame_4_Bomb
             _spriteBatch = new SpriteBatch(GraphicsDevice);
 
             // TODO: use this.Content to load your game content here
+
+            titleFont = Content.Load<SpriteFont>("TimeFont");
         }
 
         protected override void Update(GameTime gameTime)

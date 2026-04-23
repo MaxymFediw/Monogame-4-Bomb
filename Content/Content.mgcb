@@ -25,6 +25,9 @@
 /processorParam:TextureFormat=Color
 /build:bomb.png
 
+#begin digitalFont.tff.fx
+/copy:digitalFont.tff.fx
+
 #begin explosion.wav
 /importer:WavImporter
 /processor:SoundEffectProcessor
